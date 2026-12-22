@@ -15,7 +15,7 @@ import { useAuth } from "../../context/AuthContext";
 // BACKEND URL
 // ======================================================
 
-const BACKEND_URL = "http://localhost:8080";
+const BACKEND_URL = "https://main-qr-event-platform-sanikas-workspace.light-cloud.io";
 
 
 // ======================================================
