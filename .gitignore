@@ -1,0 +1,33 @@
+# Local secrets
+eventflow-backend/.env
+eventflow-backend/.env.*
+!eventflow-backend/.env.example
+
+# Build output
+node_modules/
+dist/
+target/
+
+
+# IDE files
+.idea/
+.vscode/
+.metals/
+
+# Uploaded runtime files
+uploads/
+
+# Logs
+*.log
+
+
+eventflow-backend/.bloop/
+eventflow-backend/mvn-log.txt
+eventflow-backend/events
+eventflow-backend/hs_err_pid*.log
+eventflow-backend/replay_pid*.log
+eventflow-backend/.bloop/
+eventflow-backend/mvn-log.txt
+eventflow-backend/events
+eventflow-backend/hs_err_pid*.log
+eventflow-backend/replay_pid*.log
