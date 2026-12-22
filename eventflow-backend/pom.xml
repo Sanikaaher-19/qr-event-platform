@@ -181,6 +181,14 @@
             <version>20240303</version>
         </dependency>
 
+
+        <!-- ImageKit Java SDK -->
+        <dependency>
+            <groupId>io.imagekit</groupId>
+            <artifactId>image-kit-java</artifactId>
+            <version>3.7.1</version>
+        </dependency>
+
 	</dependencies>
 	
 

@@ -1001,7 +1001,7 @@ const resolvePosterUrl = (url) => {
 
     const apiUrl =
         import.meta.env.VITE_API_URL ||
-        "http://localhost:8080/api";
+        "https://main-qr-event-platform-sanikas-workspace.light-cloud.io/api";
 
     const backendOrigin =
         apiUrl.replace(
