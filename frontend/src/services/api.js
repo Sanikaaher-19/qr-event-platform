@@ -3,7 +3,7 @@ import axios from "axios";
 const api = axios.create({
     baseURL:
         import.meta.env.VITE_API_URL ||
-        "https://main-qr-event-platform-sanikas-workspace.light-cloud.io",
+        "https://main-qr-event-platform-sanikas-workspace.light-cloud.io/api",
 
     timeout: 15000,
 
